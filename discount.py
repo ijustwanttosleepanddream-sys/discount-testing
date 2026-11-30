@@ -1,4 +1,4 @@
-from decimal import Decimal, InvalidOperation
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 
 
 # Пары (минимальная сумма заказа, скидка в процентах), по убыванию порога
@@ -35,4 +35,5 @@ for threshold, percent in DISCOUNTS:
         disc = percent
         break
 total2 = total - total * disc / PERCENT_BASE
-print("Сумма со скидкой:", total2)
+total2 = total2.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+print(f"Сумма со скидкой: {total2:.2f}")
