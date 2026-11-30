@@ -8,6 +8,6 @@
 
 **Фактический результат:** Аварийное завершение: TypeError: '>=' not supported between instances of 'str' and 'int'
 
-**Окружение:** Linux (Ubuntu 24.04.5 LTS), Python 3.13.18
+**Окружение:** Windows 11, Python 3.13.1
 
 **Серьёзность:** критическая. **Приоритет:** высокий.
